@@ -1,0 +1,148 @@
+/* /nexus/css/style.css */
+
+/* --- Importar Fuentes de Google --- */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;700&display=swap');
+
+/* --- Variables y Estilos Globales --- */
+:root {
+    --color-primario: #007bff;
+    --color-secundario: #495057;
+    --color-fondo: #f8f9fa;
+    --color-tarjeta: #ffffff;
+    --color-texto: #343a40;
+    --color-error: #dc3545;
+    --fuente-titulos: 'Playfair Display', serif;
+    --fuente-general: 'Poppins', sans-serif;
+}
+
+body {
+    font-family: var(--fuente-general);
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* --- Contenedor Principal para Formularios --- */
+.contenedor-formulario {
+    background-color: var(--color-tarjeta);
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+}
+
+.titulo-formulario {
+    font-family: var(--fuente-titulos);
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.subtitulo-formulario {
+    font-size: 1rem;
+    color: var(--color-secundario);
+    margin-bottom: 30px;
+}
+
+/* --- Estilos de Campos de Formulario --- */
+.campo-grupo {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.campo-grupo label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.campo-input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+.campo-input:focus {
+    outline: none;
+    border-color: var(--color-primario);
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+/* --- Botones --- */
+.boton {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #fff;
+    background-color: var(--color-primario);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.boton:hover {
+    background-color: #0056b3;
+}
+
+.boton-grande {
+    padding: 20px;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+/* --- Enlaces y Textos de Ayuda --- */
+.enlace-secundario {
+    color: var(--color-primario);
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.enlace-secundario:hover {
+    text-decoration: underline;
+}
+
+.linea-separadora {
+    border-top: 1px solid #dee2e6;
+    margin: 25px 0;
+}
+
+/* --- Mensajes de Error y Éxito --- */
+.mensaje-error {
+    color: var(--color-error);
+    font-size: 0.85rem;
+    margin-top: 5px;
+    text-align: left;
+}
+
+.mensaje-aviso-general {
+    background-color: rgba(220, 53, 69, 0.1);
+    color: var(--color-error);
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    border: 1px solid var(--color-error);
+}
+
+.mensaje-exito-general {
+    background-color: rgba(40, 167, 69, 0.1);
+    color: #155724;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    border: 1px solid #c3e6cb;
+}
+
+/* --- Estilos para la página de inicio (index.php) --- */
+.contenedor-rol {
+    text-align: center;
+}
